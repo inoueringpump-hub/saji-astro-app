@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0" />
+    <title>さじアストロパーク 星空リベンジ</title>
+    <script type="module" crossorigin src="./assets/index-BxU4TA1r.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CIZLZrJS.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="joystick-zone"></div>
+    
+    <div id="loading" class="overlay">
+      <div class="spinner"></div>
+      <p>星空を準備中...</p>
+    </div>
+    
+    <div id="ui" class="overlay" style="display: none;">
+      <h1>Saji Astro Park Memories</h1>
+      <p>【スマホ】左下のジョイスティックで移動、スワイプで見回す<br>【PC】W/A/S/Dキーで移動、マウスドラッグで見回す</p>
+      <button id="startButton">星空へ</button>
+    </div>
+
+    <!-- BGM -->
+    <audio id="bgm" loop>
+      <source src="./bgm.mp3" type="audio/mpeg">
+    </audio>
+
+  </body>
+</html>
